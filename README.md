@@ -55,8 +55,4 @@ The course explores advanced concepts in **algorithm analysis and design**, aimi
   - Strongly connected components  
   - Minimum spanning trees  
 ---
----
 
-## 💻 Approach
-
-This repository combines **theoretical concepts** with **practical implementations**, providing a solid foundation in algorithmic thinking and efficient problem solving.
